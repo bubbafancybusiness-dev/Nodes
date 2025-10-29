@@ -1,0 +1,22 @@
+﻿name: ResourceNodes
+main: com.bubbafancy.resourcenodes.ResourceNodes
+version: "1.0.0"
+api-version: "1.20"
+author: bubbafancybusiness-dev
+commands:
+  node:
+    description: Admin command to give/place/resource nodes.
+    usage: /node give <player> <type> [amount] | /node place <type> | /node reload
+permissions:
+  resource.node.give:
+    description: Allows giving resource node items.
+    default: op
+  resource.node.place.*:
+    description: Allows placing any type of resource node.
+    default: op
+  resource.node.break.*:
+    description: Allows breaking generated nodes to collect resources.
+    default: op
+  resource.node.reload:
+    description: Allows reloading the plugin configuration.
+    default: op

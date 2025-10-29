@@ -1,0 +1,67 @@
+﻿generationTimes:
+  STONE: 30
+  WOOD: 45
+  COAL: 60
+  IRON: 120
+  GOLD: 180
+  DIAMOND: 300
+  EMERALD: 400
+
+drops:
+  STONE:
+    material: COBBLESTONE
+    name: "&7Stone Chunk"
+    amount: 1
+    enchanted: false
+    lore:
+      - "&fA chunk of stone from the node."
+  WOOD:
+    material: OAK_LOG
+    name: "&6Wood Log"
+    amount: 1
+    enchanted: false
+    lore:
+      - "&6Freshly harvested wood."
+  COAL:
+    material: COAL
+    name: "&0Coal"
+    amount: 1
+    enchanted: false
+    lore:
+      - "&8Burnable fuel for furnaces."
+  IRON:
+    material: IRON_INGOT
+    name: "&fIron Ingot"
+    amount: 1
+    enchanted: false
+    lore:
+      - "&7Refined iron from the node."
+  GOLD:
+    material: GOLD_INGOT
+    name: "&eGold Ingot"
+    amount: 1
+    enchanted: false
+    lore:
+      - "&6Valuable metal."
+  DIAMOND:
+    material: DIAMOND
+    name: "&bDiamond"
+    amount: 1
+    enchanted: true
+    lore:
+      - "&bPrecious gemstone."
+  EMERALD:
+    material: EMERALD
+    name: "&aEmerald"
+    amount: 1
+    enchanted: true
+    lore:
+      - "&aTrade with villagers."
+
+messages:
+  no-permission: "&cYou don't have permission to do that."
+  node-placed: "&aResource node placed as stone. It will generate in %s seconds."
+  node-generate-now: "&aA node has generated here!"
+  cannot-break-node: "&cYou cannot break a node unless you are sneaking."
+  node-removed: "&aNode removed."
+  give-success: "&aGave %s %d node(s) of type %s."

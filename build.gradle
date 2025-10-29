@@ -1,0 +1,24 @@
+﻿plugins {
+    id 'java'
+}
+
+group = 'com.bubbafancy'
+version = '1.0.0'
+
+sourceCompatibility = '17'
+targetCompatibility = '17'
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://hub.spigotmc.org/nexus/content/repositories/snapshots/' }
+    maven { url = 'https://repo.papermc.org/repository/maven-public/' }
+}
+
+dependencies {
+    compileOnly "org.spigotmc:spigot-api:1.20.1-R0.1-SNAPSHOT"
+}
+
+jar {
+    archiveBaseName.set('ResourceNodes')
+    archiveVersion.set(version)
+}
